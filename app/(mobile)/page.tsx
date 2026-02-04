@@ -247,24 +247,22 @@ export default function Home() {
                 {legalStep === 1 && (
                     <div className="space-y-6">
                         <div className="text-center">
-                            <span className="inline-block px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-bold mb-3">STEP 1/3</span>
-                            <h3 className="text-xl font-bold text-slate-800 leading-snug">
-                                このアイデアを元に<br/>アプリ開発を進めても<br/>よろしいですか？
+                            <h3 className="text-lg font-bold text-slate-800 leading-relaxed mb-4">
+                                このアイデアをもとに<br/>アプリ開発を進めさせていただく<br/>ことがあります
                             </h3>
-                            <p className="text-xs text-slate-400 mt-2">※権利は主張しないお約束となります</p>
                         </div>
                         <div className="grid gap-3">
                             <button 
                                 onClick={() => setLegalStep(2)}
-                                className="w-full py-4 text-center bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-xl shadow-md transition-all active:scale-95"
+                                className="w-full py-4 text-center bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-full shadow-md transition-all active:scale-95"
                             >
-                                はい、お願いします
+                                了承する
                             </button>
                             <button 
                                 onClick={() => setLegalStep(4)} // Go to Exit
-                                className="w-full py-4 text-center bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-xl transition-all"
+                                className="w-full py-4 text-center bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-full transition-all"
                             >
-                                いいえ、結構です
+                                了承しない
                             </button>
                         </div>
                     </div>
@@ -274,21 +272,20 @@ export default function Home() {
                 {legalStep === 2 && (
                     <div className="space-y-6 animate-in slide-in-from-right-10 duration-300">
                         <div className="text-center">
-                             <span className="inline-block px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-bold mb-3">STEP 2/3</span>
-                            <h3 className="text-xl font-bold text-slate-800 leading-snug">
+                            <h3 className="text-lg font-bold text-slate-800 leading-relaxed mb-4">
                                 あなたのアイデアを<br/>サイト上で公開しても<br/>よろしいですか？
                             </h3>
                         </div>
                         <div className="grid gap-3">
                             <button 
                                 onClick={() => { setVisibility("public"); setLegalStep(3); }}
-                                className="w-full py-4 text-center bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-xl shadow-md transition-all active:scale-95"
+                                className="w-full py-4 text-center bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-full shadow-md transition-all active:scale-95"
                             >
                                 はい、公開してOKです
                             </button>
                             <button 
                                 onClick={() => { setVisibility("dev_only"); setLegalStep(3); }}
-                                className="w-full py-4 text-center bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-xl transition-all"
+                                className="w-full py-4 text-center bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-full transition-all"
                             >
                                 いいえ、開発者のみで
                             </button>
@@ -303,21 +300,20 @@ export default function Home() {
                 {legalStep === 3 && !showContactInput && (
                     <div className="space-y-6 animate-in slide-in-from-right-10 duration-300">
                         <div className="text-center">
-                             <span className="inline-block px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-bold mb-3">STEP 3/3</span>
-                            <h3 className="text-xl font-bold text-slate-800 leading-snug">
+                            <h3 className="text-lg font-bold text-slate-800 leading-relaxed mb-4">
                                 アプリが完成した際に<br/>ご連絡しても<br/>よろしいですか？
                             </h3>
                         </div>
                         <div className="grid gap-3">
                             <button 
                                 onClick={() => setShowContactInput(true)}
-                                className="w-full py-4 text-center bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-xl shadow-md transition-all active:scale-95"
+                                className="w-full py-4 text-center bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-full shadow-md transition-all active:scale-95"
                             >
                                 はい、連絡先を入力します
                             </button>
                             <button 
                                 onClick={() => handleFinalize("none")}
-                                className="w-full py-4 text-center bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-xl transition-all"
+                                className="w-full py-4 text-center bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold rounded-full transition-all"
                             >
                                 いいえ、結構です
                             </button>
